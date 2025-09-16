@@ -1,0 +1,51 @@
+product_id,product_name,category,price,stock
+1,Laptop Dell XPS,Electronics,1200,50
+2,Smartphone Samsung,Electronics,800,150
+3,Keyboard Logitech,Accessories,75,200
+4,Mouse Razer,Accessories,50,300
+5,Monitor LG,Electronics,250,100
+6,Desk Chair,Furniture,150,80
+7,Coffee Machine,Appliances,120,60
+8,Smart TV Sony,Electronics,950,45
+9,Headphones Bose,Audio,280,120
+10,Blender Vitamix,Appliances,350,70
+11,Gaming Console,Electronics,400,90
+12,Air Fryer,Appliances,90,110
+13,Webcam Logitech,Accessories,60,180
+14,External Hard Drive,Accessories,100,140
+15,Wireless Charger,Accessories,25,250
+16,Electric Kettle,Appliances,40,200
+17,Gaming Mouse,Accessories,85,130
+18,Laptop Stand,Furniture,30,160
+19,Smart Speaker,Audio,100,200
+20,Robot Vacuum,Appliances,250,55
+21,E-reader,Electronics,130,75
+22,Fitness Tracker,Wearables,80,150
+23,Drone,Electronics,500,40
+24,Portable Speaker,Audio,60,220
+25,Microwave Oven,Appliances,110,90
+26,Digital Camera,Electronics,450,65
+27,Smartwatch,Wearables,200,100
+28,Security Camera,Smart Home,150,130
+29,Smart Lock,Smart Home,180,85
+30,Vacuum Cleaner,Appliances,170,140
+31,Toaster,Appliances,35,210
+32,Gaming Keyboard,Accessories,110,120
+33,Bluetooth Earbuds,Audio,90,250
+34,Tablet,Electronics,300,95
+35,Fitness Scale,Wearables,50,180
+36,Desk Lamp,Furniture,45,170
+37,Projector,Electronics,280,60
+38,Humidifier,Appliances,55,190
+39,Portable Monitor,Electronics,150,110
+40,Smart Thermostat,Smart Home,190,70
+41,Rice Cooker,Appliances,65,150
+42,Wireless Router,Networking,85,100
+43,Laptop Bag,Accessories,40,200
+44,Power Bank,Accessories,30,220
+45,Smart Plug,Smart Home,20,300
+46,Air Purifier,Appliances,160,80
+47,Drawing Tablet,Electronics,220,90
+48,Gaming Chair,Furniture,250,70
+49,External SSD,Accessories,180,100
+50,VR Headset,Electronics,450,50

@@ -1,0 +1,51 @@
+store_id,store_name,city,region,opening_date
+1,Store A,New York,East,2019-01-01
+2,Store B,Los Angeles,West,2020-05-20
+3,Store C,Chicago,Midwest,2021-10-15
+4,Store D,Houston,South,2018-03-10
+5,Store E,Phoenix,Southwest,2022-07-22
+6,Store F,Philadelphia,East,2019-06-05
+7,Store G,San Antonio,South,2020-09-12
+8,Store H,San Diego,West,2021-04-30
+9,Store I,Dallas,South,2022-01-08
+10,Store J,San Jose,West,2020-11-18
+11,Store K,Austin,South,2021-08-25
+12,Store L,Jacksonville,South,2023-03-01
+13,Store M,Fort Worth,South,2022-09-10
+14,Store N,Columbus,Midwest,2019-12-05
+15,Store O,Charlotte,South,2020-02-14
+16,Store P,Indianapolis,Midwest,2021-06-28
+17,Store Q,Seattle,West,2023-01-15
+18,Store R,Denver,West,2022-04-10
+19,Store S,Washington,East,2020-08-08
+20,Store T,Boston,East,2021-03-12
+21,Store U,Detroit,Midwest,2023-05-01
+22,Store V,Memphis,South,2022-02-28
+23,Store W,Portland,West,2021-07-19
+24,Store X,Las Vegas,West,2020-04-05
+25,Store Y,Baltimore,East,2019-11-11
+26,Store Z,Milwaukee,Midwest,2022-06-15
+27,Store AA,Albuquerque,Southwest,2021-05-25
+28,Store BB,Tucson,Southwest,2023-04-01
+29,Store CC,Fresno,West,2022-08-18
+30,Store DD,Sacramento,West,2021-09-09
+31,Store EE,Mesa,Southwest,2020-03-20
+32,Store FF,Atlanta,South,2019-10-10
+33,Store GG,Omaha,Midwest,2021-12-12
+34,Store HH,Colorado Springs,West,2022-11-05
+35,Store II,Kansas City,Midwest,2020-07-17
+36,Store JJ,Miami,South,2023-02-20
+37,Store KK,Raleigh,South,2022-03-15
+38,Store LL,Oakland,West,2021-01-28
+39,Store MM,Minneapolis,Midwest,2020-06-06
+40,Store NN,St. Louis,Midwest,2019-09-09
+41,Store OO,Cleveland,Midwest,2022-10-25
+42,Store PP,Tampa,South,2021-04-14
+43,Store QQ,Orlando,South,2023-06-08
+44,Store RR,Pittsburgh,East,2022-05-19
+45,Store SS,Cincinnati,Midwest,2021-03-30
+46,Store TT,Anchorage,West,2020-08-22
+47,Store UU,Honolulu,West,2019-07-07
+48,Store VV,Richmond,East,2022-01-10
+49,Store WW,Boise,West,2021-02-16
+50,Store XX,Salt Lake City,West,2020-05-05
